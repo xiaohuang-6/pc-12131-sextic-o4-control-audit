@@ -1,0 +1,75 @@
+{
+  "id": "PC-012131",
+  "no": 12131,
+  "title": "Thermal critical behavior of massless two-flavor QCD",
+  "summary": "Is the chiral transition of strong-interaction theory with two massless quarks first order or continuous, and what are its critical exponents?",
+  "statement": "Consider continuum SU(3) quantum chromodynamics in infinite spatial volume with two dynamical fundamental quarks, both exactly massless, and all chemical potentials zero. At low temperature the light-quark condensate spontaneously breaks the non-singlet chiral symmetry, which is restored at a temperature Tχ. Is the transition at Tχ first order or continuous? If it is continuous, determine its static universality class and the associated exponents. Examples are the exponent for the vanishing condensate below Tχ and the one for the divergence of the chiral correlation length as T approaches Tχ from above. The strange quark is decoupled.",
+  "field": "nuclear",
+  "sub": "hot-and-dense-qcd-matter",
+  "also": [
+    "high_energy",
+    "statistical"
+  ],
+  "tags": [
+    "lattice QCD",
+    "finite-size scaling",
+    "chiral symmetry",
+    "renormalization group"
+  ],
+  "type": "numerical_bound",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2017,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-05",
+  "sources": [
+    {
+      "venue": "Phys. Rev. D",
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1612.01908",
+      "role": "posed"
+    },
+    {
+      "venue": "PoS LATTICE2025, 518",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.20099",
+      "role": "progress"
+    },
+    {
+      "venue": "Physical Review D 108, 114018",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2309.06737",
+      "role": "restated as open"
+    },
+    {
+      "venue": "Phys. Rev. Lett. 137, 061903",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.09977",
+      "role": "restated as open"
+    }
+  ],
+  "verification": "expert",
+  "still_open": "At low temperature the light-quark condensate spontaneously breaks the non-singlet chiral symmetry, which is restored at a temperature Tχ. Is the transition at Tχ first order or continuous?",
+  "still_open_source": {
+    "url": "https://arxiv.org/abs/2603.09977",
+    "locator": "Introduction, paragraphs before Fig. 1 (v3)"
+  },
+  "settled": [
+    {
+      "text": "Cuteri, Philipsen and Sciarra use tricritical scaling of the lattice critical surface, with results favoring continuity in the continuum massless theory.",
+      "url": "https://arxiv.org/abs/2107.12739",
+      "locator": ""
+    },
+    {
+      "text": "The staggered-fermion analysis allows the possibility of a separate first-order region emerging at finer lattices than those probed.",
+      "url": "https://arxiv.org/abs/2501.19251",
+      "locator": ""
+    },
+    {
+      "text": "The extended phase diagram summarizes lattice evidence for a continuous transition at two through seven massless flavors and investigates the conformal-window end.",
+      "url": "https://arxiv.org/abs/2603.20099",
+      "locator": "Sec. 1, Introduction, first paragraph (result for two through seven flavors)"
+    }
+  ]
+}

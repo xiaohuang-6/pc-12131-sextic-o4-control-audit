@@ -1,0 +1,42 @@
+{
+  "problem": "PC-012131",
+  "note": "Original run.sbatch and raw Slurm scheduler logs are omitted to avoid publishing cluster account/path metadata.",
+  "files": {
+    "archive/README.md": {
+      "bytes": 810,
+      "sha256": "82adcdc1cadbe3961ecc19e8da629b7a002a9f9fe7cce1b5fa31a2a06993b9cb"
+    },
+    "archive/problem.json": {
+      "bytes": 3187,
+      "sha256": "6e13f7d087f6ba64fbe0471be3e242e75abc923456c774560a31abd461bf9c4b"
+    },
+    "archive/solve.cpp": {
+      "bytes": 2628,
+      "sha256": "6d77fb3206ddf968890fa99f1f8fefff0b156981defed77dd4adabeee240349e"
+    },
+    "archive/results_0.json.gz": {
+      "bytes": 8946553,
+      "sha256": "76d22a748aebcc391de46776ab4c2f112ee00a564f324ce7595067906ff615c5",
+      "raw_bytes": 31187187,
+      "raw_sha256": "a5de4196b91d6ea2b8abd316efd15f537486edb91e1b45ca47a88bae929f317e"
+    },
+    "archive/results_1.json.gz": {
+      "bytes": 8996280,
+      "sha256": "49097df03360380a9ece9f8bcc80a3f273565846f6c8a34c7260a6977385404b",
+      "raw_bytes": 31200988,
+      "raw_sha256": "055ac27204651ac24093c15d1d05db76c104158cd65144bbcc5c643d1e5ea840"
+    },
+    "archive/results_2.json.gz": {
+      "bytes": 9040852,
+      "sha256": "44039f760eda5f84d4a2d27576bd82b17a13ca647a74fcbd9e9ce09243498266",
+      "raw_bytes": 31237686,
+      "raw_sha256": "36f57f61b9a2fe6bb5d1e5e5962edc5c04f6a1532cf0ded0454a9c949d722af0"
+    },
+    "archive/results_3.json.gz": {
+      "bytes": 9061063,
+      "sha256": "28d48bf2efa3f44b20b239cb3cca55b1f3eb018b6351ade264b81192bc072632",
+      "raw_bytes": 31336777,
+      "raw_sha256": "13dd4463959e97a76f7968dc9935d2717106de8428eb02be999315803c9e9212"
+    }
+  }
+}

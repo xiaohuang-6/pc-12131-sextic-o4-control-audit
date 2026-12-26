@@ -1,0 +1,7 @@
+{"step": 1, "phase": "preflight", "action": "Checked OpenRSI-Foundation/physics-commons issues for PC-12131 and PC-012131; zero prior submissions found.", "status": "ok"}
+{"step": 2, "phase": "literature", "action": "Fetched and read primary arXiv sources 1612.01908v3, 2107.12739v2 (with ancillary data and fit_outcome.tex), 2309.06737v3, 2501.19251v2, 2603.09977v3, and 2603.20099.", "status": "ok"}
+{"step": 3, "phase": "archive_audit", "action": "Compressed 4 archived result shards (1,048,576 rows) with gzip -9 -n, built SHA-256 archive_manifest.json, omitted scheduler metadata.", "status": "ok"}
+{"step": 4, "phase": "symbolic_and_arb", "action": "Derived Theorems 1-4 in SymPy and certified with 80-dps python-flint Arb and mpmath; caught exact Euler-Maclaurin sign -7/480, flint x**2 zero-ball quirk, and Goldstone -3/(8s^2) sign.", "status": "ok"}
+{"step": 5, "phase": "solver_repair", "action": "Implemented portable ISO C++17 solve_fixed.cpp (audit/legacy/o4 modes) with z=0 split and +/-5,10,16 sigma peak-clustered Gauss-Legendre; fixed legacy nan->null JSON.", "status": "ok"}
+{"step": 6, "phase": "verification", "action": "Ran verify.sh twice byte-identically on CPU compute node (g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror) and verify.sh --tamper (14/14 rejected).", "status": "ok"}
+{"step": 7, "phase": "summary", "action": "max_cpp_audit_rel_err=2.867e-15, max_cpp_o4_rel_err=9.618e-13, stress_legacy_k4_rel_err=7.842e-05 vs stress_audit_k4_rel_err=2.012e-11, thm1_tail_log10_ub=-670.33, thm4_wilson_diffs=0.0.", "status": "ok"}

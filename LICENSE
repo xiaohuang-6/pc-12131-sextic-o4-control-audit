@@ -1,0 +1,16 @@
+Dual License
+------------
+Unless otherwise noted in a file header or provenance note:
+- Source code (including `solve_fixed.cpp`, `verify.py`, `verify.sh`) is licensed
+  under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+- Documentation, proofs, data manifests, logs, and verification outputs (including
+  `README.md`, `proof.md`, `log.md`, `manifest.json`, `check_output.txt`,
+  `data/*`, `trace/*`) are licensed under Creative Commons Attribution 4.0
+  International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+Archived third-party or precomputed materials:
+- `archive/` contains verbatim provenance copies of the precomputed exploratory
+  toy-model inputs and outputs audited here.
+- `data/lit_2107_12739.json` reproduces brief numeric tables extracted from the
+  public ancillary files and `fit_outcome.tex` of arXiv:2107.12739v2
+  (Cuteri, Philipsen, Sciarra, 2021) solely for reproducible audit verification.
